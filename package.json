@@ -1,0 +1,20 @@
+{
+  "name": "@futuristicsoftwares/terminaldeck",
+  "version": "1.0.0",
+  "description": "FS-OS // TerminalDeck core agentic CLI, hardware telemetry & host shell bridge",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "terminaldeck": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs sysinfo",
+    "net": "node src/index.mjs net"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FuturisticSoftwares/TerminalDeck.git"
+  },
+  "author": "Cabin Castle (PinoyUnknown) — Team White Hat",
+  "license": "MIT"
+}
